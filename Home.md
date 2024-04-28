@@ -29,4 +29,4 @@ Scenario - The power button IR control for a TV is pressed on M5Core2 (from nrf5
 ## Current Progress
 - Basic Zephyr implemented on M5Core2
 - nrf52840 can receive IR signals
-- Bought a TV (Facebook Marketplace)
+- Purchased a TV (Facebook Marketplace)
