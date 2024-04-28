@@ -22,6 +22,8 @@ The application is designed to be controlled via the Home Assistant online dashb
  ## System Overview
 MQTT Connection between M5Core2, NRF52840 DK Board and Home Assistant online dashboard
 IR Transceiver control between appliances
+![image](https://github.com/thomasp001/Artemis-Copper/assets/13398277/0381e3da-0297-447e-9438-1b2e75261f70)
+
 
 ## DIKW Pyramid
 Scenario - The power button IR control for a TV is pressed on M5Core2 (from nrf52840 perspective)
