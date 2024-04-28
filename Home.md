@@ -12,3 +12,22 @@ The application is designed to be controlled via the Home Assistant online dashb
 4. M5Core2 MQTT connected to nrf52840 dk 
 5. nrf52840 dk handles communication from m5core2 MQTT and IR transceiver simultaneously
 
+## Equipment Required
+- nrf52840 dk board
+- M5Core2
+- IR Transmitter
+- IR Reciever
+- 2 devices capable of IR control and corresponding remotes
+
+ ## System Overview
+MQTT Connection between M5Core2, NRF52840 DK Board and Home Assistant online dashboard
+IR Transceiver control between appliances
+
+## DIKW Pyramid
+Scenario - The power button IR control for a TV is pressed on M5Core2 (from nrf52840 perspective)
+
+## Current Progress
+- Basic Zephyr implemented on M5Core2
+- nrf52840 can receive IR signals
+- Bought a TV
+
