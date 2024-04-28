@@ -25,6 +25,7 @@ IR Transceiver control between appliances
 
 ## DIKW Pyramid
 Scenario - The power button IR control for a TV is pressed on M5Core2 (from nrf52840 perspective)
+![image](https://github.com/thomasp001/Artemis-Copper/assets/13398277/4a68a398-cf03-434c-b752-04e37877ba1a)
 
 ## Current Progress
 - Basic Zephyr implemented on M5Core2
