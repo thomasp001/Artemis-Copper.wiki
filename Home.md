@@ -5,6 +5,11 @@
 The goal of the project is to create a universal remote via IR control. The features included within the remote include a mobile interface to act as the remote itself and a base node to handle the IR signalling
 The application is designed to be controlled via the Home Assistant online dashboard allowing remote connection to the appliances to be possible. 
 
+## Team Members
+### Thomas Payne - 46417129
+My contribution to this project is centered around the nrf52840, designing and implementing a bluetooth protocol for connection to the M5Core2 and ensuring that the logic for recording, saving and transmitting IR codes is effective. Additionally, I'm responsible for using the home assistant API to create a home assistant integration that connects to the M5Core2 for control of IR devices anywhere in the world.
+### Lachlan Johnson - 46979476
+
 ## Key Performance Indicators
 1. M5Core2 Touchscreen implemented 
 2. IR connection sent to a device
