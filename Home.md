@@ -9,6 +9,8 @@ The application is designed to be controlled via the Home Assistant online dashb
 ### Thomas Payne - 46417129
 My contribution to this project is centered around the nrf52840, designing and implementing a bluetooth protocol for connection to the M5Core2 and ensuring that the logic for recording, saving and transmitting IR codes is effective. Additionally, I'm responsible for using the home assistant API to create a home assistant integration that connects to the M5Core2 for control of IR devices anywhere in the world.
 ### Lachlan Johnson - 46979476
+My role within the team will be creating the interface for the M5Core2 and connections MQTT connections. This will handle all of the interface control either by the touchscreen UI or the Home Assistant dashboard. This scope was chosen as it is a clear segregation between the functional IR part of the device and the visible front end.
+
 
 ## Key Performance Indicators
 1. M5Core2 Touchscreen implemented 
