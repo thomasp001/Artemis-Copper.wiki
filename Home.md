@@ -48,6 +48,5 @@ Scenario - The power button IR control for a TV is pressed on M5Core2 (from nrf5
 
 
 ## Current Progress
-- Basic Zephyr implemented on M5Core2
 - Researched IR codes and their different implementations, notes taken
 - Purchased a TV (Facebook Marketplace)
