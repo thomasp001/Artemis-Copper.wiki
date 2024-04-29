@@ -13,11 +13,15 @@ My role within the team will be creating the interface for the M5Core2 and conne
 
 
 ## Key Performance Indicators
-1. M5Core2 Touchscreen implemented 
-2. IR connection sent to a device
-3. IR connection received from remote
-4. M5Core2 MQTT connected to nrf52840 dk 
-5. nrf52840 dk handles communication from m5core2 MQTT and IR transceiver simultaneously
+### 1. M5Core2 Touchscreen implemented
+The M5Core2 has a well thought out touchscreen interface for recording and calling back IR codes.
+### 2. IR connection sent to a device
+The NRF52840 effectively and predictably can send IR codes to appliances.
+### 3. IR connection received from remote control
+The NRF52840 can learn IR codes from an existing remote control.
+### 4. M5Core2 bluetooth connected to nrf52840 dk
+A stable connection between the M5Core2 & nrf52840 exists  
+### 5. nrf52840 dk handles communication from m5core2 MQTT and IR transceiver simultaneously
 
 ## Equipment Required
 - nrf52840 dk board
