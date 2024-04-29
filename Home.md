@@ -20,8 +20,10 @@ The NRF52840 effectively and predictably can send IR codes to appliances.
 ### 3. IR connection received from remote control
 The NRF52840 can learn IR codes from an existing remote control.
 ### 4. M5Core2 bluetooth connected to nrf52840 dk
-A stable connection between the M5Core2 & nrf52840 exists  
-### 5. nrf52840 dk handles communication from m5core2 MQTT and IR transceiver simultaneously
+A stable connection between the M5Core2 & nrf52840 exists allowing for two way communication.
+### 5. M5Core2 connects to custom home assistant integration
+A home assistant integration is created that allows for a variety of button presses to be triggered from a internet facing web dashboard.
+
 
 ## Equipment Required
 - nrf52840 dk board
