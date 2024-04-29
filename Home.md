@@ -37,6 +37,8 @@ MQTT Connection between M5Core2, NRF52840 DK Board and Home Assistant online das
 IR Transceiver control between appliances
 ![image](https://github.com/thomasp001/Artemis-Copper/assets/13398277/d22e64ba-83d5-4866-9177-3a99ac2ac77d)
 
+## Message Protocol Diagram
+![image](https://github.com/thomasp001/Artemis-Copper/assets/13398277/9ee9b1fc-9df2-45e5-8c86-9aeec01785e9)
 
 
 ## DIKW Pyramid
